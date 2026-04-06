@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apex Cleaning Concepts LLC - Professional commercial and residential cleaning services in Dallas, TX. Expert cleaning solutions for homes and businesses.">
+    <meta name="keywords" content="cleaning service, commercial cleaning, residential cleaning, Dallas TX, professional cleaners">
+    <title>Apex Cleaning Concepts LLC | Professional Cleaning Services Dallas TX</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff;
+        }
+
+        /* Promo Bar */
+        .promo-bar {
+            background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+            color: white;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .promo-bar p {
+            margin: 0;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(0, 102, 204, 0.1);
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #0066cc 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #0066cc;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #0066cc;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 102, 204, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 50%, #f5faff 100%);
+            padding: 100px 20px;
+            text-align: center;
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 102, 204, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+            letter-spacing: -1px;
+        }
+
+        .hero-highlight {
+            background: linear-gradient(135deg, #0066cc 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .secondary-button {
+            border: 2px solid #0066cc;
+            color: #0066cc;
+            background: transparent;
+            padding: 10px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .secondary-button:hover {
+            background: #0066cc;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: #f9f9f9;
+            padding: 50px 20px;
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .trust-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .trust-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .trust-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .trust-item h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .trust-item p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 42px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+            letter-spacing: -1px;
+        }
+
+        .section-title span {
+            background: linear-gradient(135deg, #0066cc 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Services Grid */
+        #services {
+            background: linear-gradient(135deg, #fafbfc 0%, #f0f7ff 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 5px 20px rgba(0, 102, 204, 0.08);
+            border: 1px solid rgba(0, 102, 204, 0.1);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .service-card.animated {
+            animation: slideUp 0.6s ease forwards;
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 102, 204, 0.15);
+            border-color: rgba(0, 102, 204, 0.3);
+        }
+
+        .service-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* Why Choose Us */
+        #why-us {
+            background: white;
+        }
+
+        .why-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .why-features {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+            opacity: 0;
+            transform: translateX(-20px);
+        }
+
+        .feature-item.animated {
+            animation: slideLeft 0.6s ease forwards;
+        }
+
+        @keyframes slideLeft {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .feature-checkmark {
+            color: #0066cc;
+            font-size: 24px;
+            flex-shrink: 0;
+            margin-top: 5px;
+        }
+
+        .feature-item h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+
+        .feature-item p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .why-image {
+            background: linear-gradient(135deg, #0066cc 0%, #00d4ff 100%);
+            border-radius: 15px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* How It Works */
+        #how-it-works {
+            background: linear-gradient(135deg, #fafbfc 0%, #f0f7ff 100%);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            position: relative;
+        }
+
+        .step {
+            text-align: center;
+            opacity: 0;
+            transform: scale(0.9);
+        }
+
+        .step.animated {
+            animation: zoomIn 0.6s ease forwards;
+        }
+
+        @keyframes zoomIn {
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+
+        .step h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .step p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Reviews */
+        #reviews {
+            background: white;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background: #f9f9f9;
+            border-radius: 12px;
+            padding: 30px;
+            border: 1px solid #e0e0e0;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .review-card.animated {
+            animation: slideUp 0.6s ease forwards;
+        }
+
+        .stars {
+            color: #ffc107;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .review-author {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: #1a1a1a;
+            font-size: 14px;
+        }
+
+        .review-title {
+            color: #0066cc;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        /* Contact Form */
+        #contact {
+            background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+            color: white;
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        #contact .section-title {
+            color: white;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            transition: box-shadow 0.3s ease;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            background: white;
+            color: #0066cc;
+            padding: 12px 32px;
+            border: none;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-success {
+            display: none;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid white;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 50px 20px 20px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #00d4ff;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-section a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #00d4ff;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #333;
+            padding-top: 30px;
+            text-align: center;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .why-content {
+                grid-template-columns: 1fr;
+            }
+
+            .why-image {
+                height: 300px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 50px 20px;
+            }
+
+            .hero {
+                padding: 60px 20px;
+                min-height: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .promo-bar {
+                font-size: 12px;
+                padding: 10px 15px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .cta-button,
+            .secondary-button {
+                width: 100%;
+            }
+
+            .trust-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Promo Bar -->
+    <div class="promo-bar">
+        <p>Limited Time: Get 20% off your first cleaning service! Call now for details.</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Apex Cleaning</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#how-it-works">Process</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact" class="cta-button">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Professional Cleaning Services for <span class="hero-highlight">Dallas Homes & Businesses</span></h1>
+            <p>Experience pristine cleanliness with Apex Cleaning Concepts LLC. From residential deep cleans to comprehensive commercial solutions, we deliver excellence every time.</p>
+            <div class="hero-buttons">
+                <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get Free Quote</button>
+                <button class="secondary-button" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">View Services</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <div class="trust-container">
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <h3>15+ Years</h3>
+                <p>Trusted cleaning expertise</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">👥</div>
+                <h3>500+ Clients</h3>
+                <p>Satisfied customers served</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">🔒</div>
+                <h3>Fully Insured</h3>
+                <p>Complete coverage & bonded</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">⭐</div>
+                <h3>4.9/5 Rating</h3>
+                <p>Exceptional customer reviews</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our Cleaning <span>Services</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">🏠</span>
+                    <h3>Residential Cleaning</h3>
+                    <p>Regular house cleaning, deep cleaning, move-in/move-out cleaning, and post-renovation cleanup. We handle everything to keep your home spotless.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🏢</span>
+                    <h3>Commercial Cleaning</h3>
+                    <p>Office spaces, retail stores, warehouses, and facilities. Professional janitorial services tailored to maintain your business image.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">✨</span>
+                    <h3>Deep Cleaning</h3>
+                    <p>Comprehensive cleaning of every nook and cranny. Perfect for seasonal maintenance or when you need that extra-thorough clean.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🪟</span>
+                    <h3>Window & Pressure Washing</h3>
+                    <p>Crystal-clear windows and pristine exteriors. We handle residential and commercial pressure washing with expert care.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🧹</span>
+                    <h3>Carpet & Floor Care</h3>
+                    <p>Professional carpet cleaning, hardwood floor maintenance, and tile restoration. Extended life and beauty for your floors.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🎯</span>
+                    <h3>Customized Plans</h3>
+                    <p>We create tailored cleaning schedules based on your specific needs. Weekly, bi-weekly, monthly, or one-time service options available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose <span>Apex Cleaning</span></h2>
+            <div class="why-content">
+                <div class="why-features">
+                    <div class="feature-item">
+                        <div class="feature-checkmark">✓</div>
+                        <div>
+                            <h4>Eco-Friendly Products</h4>
+                            <p>We use safe, environmentally responsible cleaning solutions that protect your health and the planet.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-checkmark">✓</div>
+                        <div>
+                            <h4>Trained Professionals</h4>
+                            <p>All staff members are thoroughly trained, background-checked, and committed to excellence.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-checkmark">✓</div>
+                        <div>
+                            <h4>Flexible Scheduling</h4>
+                            <p>Work around your schedule with convenient appointment times and flexible service frequency options.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-checkmark">✓</div>
+                        <div>
+                            <h4>Satisfaction Guarantee</h4>
+                            <p>Not completely satisfied? We'll re-clean at no charge. Your happiness is our priority.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-checkmark">✓</div>
+                        <div>
+                            <h4>Competitive Pricing</h4>
+                            <p>Transparent quotes with no hidden fees. Premium service at affordable rates for Dallas residents and businesses.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-image">🧼</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It <span>Works</span></h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Get a Free Quote</h3>
+                    <p>Contact us or fill out our online form. Describe your cleaning needs, and we'll provide a detailed estimate.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Schedule Service</h3>
+                    <p>Choose your preferred date and time. We work around your schedule with flexible appointment options.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Professional Cleaning</h3>
+                    <p>Our expert team arrives fully equipped to deliver exceptional results using proven cleaning techniques.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Your Satisfaction</h3>
+                    <p>We stand by our work. Enjoy your pristine space and contact us for ongoing maintenance if needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our <span>Clients Say</span></h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Apex Cleaning transformed our office. The team is professional, efficient, and respectful. We've been using them for two years without any issues."</p>
+                    <div class="review-author">Sarah Mitchell</div>
+                    <div class="review-title">Property Manager, Dallas</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Best cleaning service in Dallas! They're thorough, reliable, and actually show up on time. My house has never looked better. Highly recommend!"</p>
+                    <div class="review-author">James Rodriguez</div>
+                    <div class="review-title">Homeowner, Richardson</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"We use Apex for both our residential and commercial properties. Their attention to detail is exceptional. They handle everything professionally and efficiently."</p>
+                    <div class="review-author">Jennifer Chen</div>
+                    <div class="review-title">Real Estate Investor, Arlington</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The team went above and beyond during our move-in cleaning. Every corner was spotless. Fair pricing and outstanding service. Will definitely use again!"</p>
+                    <div class="review-author">Marcus Thompson</div>
+                    <div class="review-title">New Homeowner, Plano</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Get Your <span>Free Quote</span></h2>
+            <div class="form-success" id="formSuccess">Thank you! We'll be in touch within 24 hours.</div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Type</label>
+                    <select id="service" name="service" style="width: 100%; padding: 12px 16px; border: none; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 14px;">
+                        <option>Select a service...</option>
+                        <option>Residential Cleaning</option>
+                        <option>Commercial Cleaning</option>
+                        <option>Deep Cleaning</option>
+                        <option>Window & Pressure Washing</option>
+                        <option>Carpet & Floor Care</option>
+                        <option>Other (describe below)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell us about your cleaning needs</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="form-submit">Get My Free Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Apex Cleaning Concepts LLC</h3>
+                <p style="color: #aaa; font-size: 14px; margin-bottom: 15px;">Professional cleaning services for Dallas homes and businesses.</p>
+                <p style="color: #aaa; font-size: 14px;">Dallas, TX</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#services">Residential Cleaning</a></li>
+                    <li><a href="#services">Commercial Cleaning</a></li>
+                    <li><a href="#services">Deep Cleaning</a></li>
+                    <li><a href="#services">Window Washing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#why-us">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p style="color: #aaa; font-size: 14px; margin-bottom: 10px;"><strong>Phone:</strong> (972) 555-0123</p>
+                <p style="color: #aaa; font-size: 14px; margin-bottom: 10px;"><strong>Email:</strong> info@apexcleaning.com</p>
+                <p style="color: #aaa; font-size: 14px;"><strong>Service Area:</strong> Dallas, TX & Surrounding</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Apex Cleaning Concepts LLC. All rights reserved. | Licensed & Insured</p>
+        </div>
+    </footer>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Apex Cleaning Concepts LLC",
+        "image": "https://apexcleaning.com/logo.png",
+        "description": "Professional commercial and residential cleaning services in Dallas, TX",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Dallas",
+            "addressLocality": "Dallas",
+            "addressRegion": "TX",
+            "postalCode": "75201",
+            "addressCountry": "US"
+        },
+        "telephone": "(972) 555-0123",
+        "email": "info@apexcleaning.com",
+        "url": "https://apexcleaning.com",
+        "priceRange": "$$",
+        "areaServed": {
+            "@type": "City",
+            "name": "Dallas"
+        },
+        "serviceType": [
+            "Residential Cleaning",
+            "Commercial Cleaning",
+            "Deep Cleaning",
+            "Window Washing",
+            "Pressure Washing",
+            "Carpet Cleaning"
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "87"
+        }
+    }
+    </script>
+
+    <!-- Animations & Form Handler -->
+    <script>
+        /*
+         * IntersectionObserver for scroll animations
+         */
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        /*
+         * Observe service cards for animation
+         */
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach(function(card) {
+            observer.observe(card);
+        });
+
+        /*
+         * Observe feature items for animation
+         */
+        const featureItems = document.querySelectorAll('.feature-item');
+        featureItems.forEach(function(item) {
+            observer.observe(item);
+        });
+
+        /*
+         * Observe steps for animation
+         */
+        const steps = document.querySelectorAll('.step');
+        steps.forEach(function(step) {
+            observer.observe(step);
+        });
+
+        /*
+         * Observe review cards for animation
+         */
+        const reviewCards = document.querySelectorAll('.review-card');
+        reviewCards.forEach(function(card) {
+            observer.observe(card);
+        });
+
+        /*
+         * Contact form handler
+         */
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('formSuccess');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            /*
+             * Collect form data
+             */
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                service: document.getElementById('service').value,
+                message: document.getElementById('message').value,
+                timestamp: new Date().toISOString()
+            };
+
+            /*
+             * Show success message
+             */
+            formSuccess.style.display = 'block';
+
+            /*
+             * Reset form
+             */
+            contactForm.reset();
+
+            /*
+             * Hide success message after 5 seconds
+             */
+            setTimeout(function() {
+                formSuccess.style.display = 'none';
+            }, 5000);
+
+            /*
+             * Log form submission (for demo purposes)
+             */
+            console.log('Form submitted:', formData);
+        });
+
+        /*
+         * Stagger animation delays for feature items
+         */
+        featureItems.forEach(function(item, index) {
+            item.style.animationDelay = (index * 0.1) + 's';
+        });
+
+        /*
+         * Stagger animation delays for service cards
+         */
+        serviceCards.forEach(function(card, index) {
+            card.style.animationDelay = (index * 0.1) + 's';
+        });
+
+        /*
+         * Stagger animation delays for steps
+         */
+        steps.forEach(function(step, index) {
+            step.style.animationDelay = (index * 0.15) + 's';
+        });
+
+        /*
+         * Stagger animation delays for review cards
+         */
+        reviewCards.forEach(function(card, index) {
+            card.style.animationDelay = (index * 0.1) + 's';
+        });
+    </script>
+</body>
+</html>
